@@ -4,7 +4,7 @@ I build working software with AI agents. I take an unfamiliar problem, write a s
 
 The projects below cover robotics, finance, economics, physiology, mechanical engineering and 3D. Each repository explains what was built, how the agents were used and how to run it.
 
-## Robotics
+## Robotics: from image processing to action
 
 | Project | What it shows |
 |---|---|
