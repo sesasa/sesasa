@@ -25,6 +25,12 @@ The projects below cover robotics, finance, economics, physiology, mechanical en
 | [**3d-house-walkthrough**](https://github.com/sesasa/3d-house-walkthrough) | A Danish villa rebuilt from photos into a walkable Three.js house with GPU-baked lighting (Blender on RunPod), Unreal scenes and an OpenFOAM winter heating study. |
 | [**forklift-explained**](https://github.com/sesasa/forklift-explained) | A narrated, physics-backed explainer of a forklift powertrain, with CI deployment to GitHub Pages. |
 
+## Living system hypothesis
+
+| Project | What it shows |
+|---|---|
+| [**hidden-agency-hypothesis**](https://github.com/sesasa/hidden-agency-hypothesis) | Two linked, speculative hypotheses: that biological self-organization may hide microscopic, possibly quantum-level agents that model and engineer living systems, and that evolution, consciousness and civilization may be successive levels of the same recursive scaling of intelligence. |
+
 ## Featured
 
 | Project | What it shows |
