@@ -10,7 +10,7 @@ The projects below cover robotics, finance, economics, physiology, mechanical en
 |---|---|
 | [**soarm-mujoco-mirror**](https://github.com/sesasa/soarm-mujoco-mirror) | A real SO-101 arm with a calibrated MuJoCo twin. Say "pick and place the biscuit": GPT picks the object from the camera image, then SciPy/MuJoCo IK plans the motion and the real arm executes it. Videos: [GPT pick-and-place](https://github.com/sesasa/soarm-mujoco-mirror/blob/main/media/gpt-pick-and-place.mp4), [sim-to-real grasp](https://github.com/sesasa/soarm-mujoco-mirror/blob/main/media/sim-to-real-grasp.mp4). |
 
-## Simulation and modelling
+## System-level simulation and modelling
 
 | Project | What it shows |
 |---|---|
