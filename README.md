@@ -1,6 +1,6 @@
 # Saeed Asadzadeh
 
-I build working software with AI agents. I take an unfamiliar problem, write a spec with clear acceptance criteria, and direct coding agents (**Claude Code** and **OpenAI Codex**) through staged delivery, independent review and automated testing. Where it fits, I make the agents check each other's work.
+I have a multidisciplinary background in biological and industrial systems, with research on the driving mechanisms in both. I build working software with AI agents (**Claude Code** and **OpenAI Codex**), taking each problem from a written spec to tested code.
 
 The projects below cover robotics, finance, economics, physiology, mechanical engineering and 3D. Each repository explains what was built, how the agents were used and how to run it.
 
@@ -24,13 +24,6 @@ The projects below cover robotics, finance, economics, physiology, mechanical en
 |---|---|
 | [**3d-house-walkthrough**](https://github.com/sesasa/3d-house-walkthrough) | A Danish villa rebuilt from photos into a walkable Three.js house with GPU-baked lighting (Blender on RunPod), Unreal scenes and an OpenFOAM winter heating study. |
 | [**forklift-explained**](https://github.com/sesasa/forklift-explained) | A narrated, physics-backed explainer of a forklift powertrain, with CI deployment to GitHub Pages. |
-
-## How I work with agents
-
-- **Spec first.** I write a brief with phases and acceptance criteria. The agent builds one phase, then stops for review.
-- **Independent review.** One agent builds and the other reviews. Codex usually builds with Claude Code consulting, or Claude Code builds with Codex consulting. Their reviews and decisions are kept in the repo.
-- **Verifiable output.** Invariants, golden regressions, unit tests and Playwright tests, plus a documented source for every model assumption.
-- **Provenance.** Sourced data, pinned snapshots and recorded design decisions (`DECISIONS.md`).
 
 ## Featured
 
