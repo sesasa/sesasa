@@ -1,6 +1,6 @@
 # Saeed Asadzadeh
 
-I have a multidisciplinary background in biological and industrial systems, with research on the driving mechanisms in both. I build working software with AI agents, taking each problem from a written spec to tested code.
+I have a multidisciplinary background in biological and industrial systems, with focus on physics-based modeling and simulation. I build working software with AI agents, taking each problem from a written spec to tested code.
 
 The projects below cover robotics, finance, economics, physiology, mechanical engineering and 3D. Each repository explains what was built, how the agents were used and how to run it.
 
