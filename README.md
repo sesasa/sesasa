@@ -4,13 +4,6 @@ I build working software with AI agents. I take an unfamiliar problem, write a s
 
 The projects below cover robotics, finance, economics, physiology, mechanical engineering and 3D. Each repository explains what was built, how the agents were used and how to run it.
 
-## Featured
-
-| Project | What it shows |
-|---|---|
-| [**cad-operations-atlas**](https://github.com/sesasa/cad-operations-atlas) | An interactive Three.js atlas of 44 CAD modeling operations, from extrude and loft to zebra stripes and mold splits, with three worked examples built step by step: a 6'0" shortboard, an outboard propeller and a snap-fit enclosure. [**Live demo**](https://sesasa.github.io/cad-operations-atlas/) |
-| [**snap-fit-enclosure**](https://github.com/sesasa/snap-fit-enclosure) | An ABS enclosure whose lid clips on with four cantilever snap hooks: a CadQuery model, a section-view animation of the hooks snapping in, and a 3D finite-element analysis (gmsh and scikit-fem) that found the first design at its strain limit and led to a tapered hook. [**Live demo**](https://sesasa.github.io/snap-fit-enclosure/) |
-
 ## Robotics
 
 | Project | What it shows |
@@ -38,3 +31,10 @@ The projects below cover robotics, finance, economics, physiology, mechanical en
 - **Independent review.** One agent builds and the other reviews. Codex usually builds with Claude Code consulting, or Claude Code builds with Codex consulting. Their reviews and decisions are kept in the repo.
 - **Verifiable output.** Invariants, golden regressions, unit tests and Playwright tests, plus a documented source for every model assumption.
 - **Provenance.** Sourced data, pinned snapshots and recorded design decisions (`DECISIONS.md`).
+
+## Featured
+
+| Project | What it shows |
+|---|---|
+| [**cad-operations-atlas**](https://github.com/sesasa/cad-operations-atlas) | An interactive Three.js atlas of 44 CAD modeling operations, from extrude and loft to zebra stripes and mold splits, with three worked examples built step by step: a 6'0" shortboard, an outboard propeller and a snap-fit enclosure. [**Live demo**](https://sesasa.github.io/cad-operations-atlas/) |
+| [**snap-fit-enclosure**](https://github.com/sesasa/snap-fit-enclosure) | An ABS enclosure whose lid clips on with four cantilever snap hooks: a CadQuery model, a section-view animation of the hooks snapping in, and a 3D finite-element analysis (gmsh and scikit-fem) that found the first design at its strain limit and led to a tapered hook. [**Live demo**](https://sesasa.github.io/snap-fit-enclosure/) |
