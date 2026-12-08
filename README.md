@@ -15,8 +15,8 @@ The projects below cover robotics, finance, economics, physiology, mechanical en
 | Project | What it shows |
 |---|---|
 | [**human-energy-flow**](https://github.com/sesasa/human-energy-flow) | A metabolism, exercise and adaptation simulator based on real food data, with more than ten test suites and independent agent reviews. [**Live demo**](https://sesasa.github.io/human-energy-flow/) |
-| [**city-economy-simulator**](https://github.com/sesasa/city-economy-simulator) | An 11-stage, stock-flow-consistent economy simulator built with Claude Code from a spec. Plugin layers, 178 tests and an animated town twin. |
-| [**money-lab**](https://github.com/sesasa/money-lab) | An interactive monetary-economy lab (React and TypeScript). Built with Codex, with the architecture reviewed by Claude. |
+| [**city-economy-simulator**](https://github.com/sesasa/city-economy-simulator) | An 11-stage, stock-flow-consistent economy simulator. Plugin layers, 178 tests and an animated town twin. |
+| [**money-lab**](https://github.com/sesasa/money-lab) | An interactive monetary-economy lab (React and TypeScript). |
 
 ## Interactive 3D and engineering
 
